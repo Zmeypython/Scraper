@@ -1,0 +1,32 @@
+# Папки IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Кэш Python
+pycache/
+*.pyc
+*.pyo
+*.pyd
+
+# Виртуальные окружения
+venv/
+env/
+.venv/
+
+# Файлы окружения
+.env
+.env.local
+
+# Логи
+*.log
+logs/
+
+# Операционные системы
+.DS_Store
+Thumbs.db
+
+# Временные файлы
+*.tmp
+*.temp
